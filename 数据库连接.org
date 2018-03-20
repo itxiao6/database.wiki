@@ -1,9 +1,9 @@
 1.连接数据库
 `
-<?php
-# 连接数据库
+       <?php
+       # 连接数据库
         // 实例化数据库容器
-        $capsule = new DB;
+        $capsule = new \Itxiao6\Database\Capsule\Manager;
         // 添加连接到容器内
         $capsule->addConnection([
             'driver'    => 'mysql',
